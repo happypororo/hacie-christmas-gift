@@ -1,0 +1,3950 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HACIE 크리스마스 윈터 기프트</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="HACIE 크리스마스 윈터 기프트">
+<meta property="og:description" content="원하시는 스타일과 사이즈·배송 정보를 남겨주세요.">
+<meta property="og:url" content="https://happypororo.github.io/hacie-christmas-gift/">
+<meta property="og:site_name" content="HACIE">
+<meta property="og:image" content="https://happypororo.github.io/hacie-christmas-gift/og-christmas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HACIE 크리스마스 윈터 기프트">
+<meta name="twitter:description" content="원하시는 스타일과 사이즈·배송 정보를 남겨주세요.">
+<meta name="twitter:image" content="https://happypororo.github.io/hacie-christmas-gift/og-christmas.jpg">
+<style>
+:root {
+  --bg: #F6F4F0;
+  --surface: #FDFCFA;
+  --surface-alt: #EEEAE3;
+  --ink: #181716;
+  --muted: #6E665D;
+  --line: #DCD6CC;
+  --line-strong: #181716;
+  --accent: #6E6254;
+  --ok-bg: #E7EFE8;
+  --ok-ink: #24472B;
+  --sold-bg: #F0E6E4;
+  --sold-ink: #7A352E;
+  --display: "Bodoni Moda", "Hahmlet", Georgia, serif;
+  --sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141312;
+    --surface: #1C1A18;
+    --surface-alt: #262320;
+    --ink: #EFECE6;
+    --muted: #A79E92;
+    --line: #312D28;
+    --line-strong: #EFECE6;
+    --accent: #B7AA9A;
+    --ok-bg: #1D2F21;
+    --ok-ink: #A8D2AE;
+    --sold-bg: #331E1C;
+    --sold-ink: #E2A29B;
+  }
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  padding-bottom: calc(48px + env(safe-area-inset-bottom));
+}
+
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.masthead {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.masthead-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: var(--display);
+  font-size: 32px;
+  letter-spacing: 0.14em;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1;
+}
+
+.season-tag {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+
+.masthead-note {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+/* Section Jump Bar */
+.jump-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+}
+.jump-bar::-webkit-scrollbar { display: none; }
+
+.jump-btn {
+  flex: 1 0 auto;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+.jump-btn:active { opacity: 0.7; }
+.jump-btn.active {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+  font-weight: 600;
+}
+
+/* Section titles */
+.sec {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--line);
+}
+.sec:last-of-type { border-bottom: 0; }
+
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.sec-title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.sec-title .num {
+  font-family: var(--display);
+  font-size: 21px;
+  margin-right: 8px;
+  font-weight: 500;
+}
+
+.sec-sub {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+/* 0. Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+.p-card {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  cursor: pointer;
+  color: inherit;
+  font-family: inherit;
+  transition: border-color 0.15s ease, transform 0.12s ease;
+  min-width: 0;
+}
+.p-card:active { transform: scale(0.985); }
+.p-card.selected {
+  border-color: var(--line-strong);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+}
+
+.p-thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: var(--surface-alt);
+  overflow: hidden;
+}
+.p-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.p-stock-chip {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--ok-bg);
+  color: var(--ok-ink);
+  letter-spacing: 0.01em;
+}
+
+.p-check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  background: var(--ink);
+  color: var(--bg);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+.p-card.selected .p-check { display: flex; }
+
+.p-meta {
+  padding: 11px 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.p-style {
+  font-size: 11.5px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.p-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.32;
+  color: var(--ink);
+}
+
+.p-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+.p-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  background: var(--surface-alt);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+.p-tag.fill {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.p-tag.fit {
+  background: var(--ok-bg);
+  color: var(--ok-ink);
+  border-color: transparent;
+}
+
+.p-colors {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+/* 1. Selected Gallery */
+.selected-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+@media (min-width: 820px) {
+  .selected-layout {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: 28px;
+    align-items: start;
+  }
+}
+
+.gallery-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.color-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.cf-btn {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.cf-btn.active {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+  font-weight: 600;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.g-shot {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+.g-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.g-cap {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 6px 8px;
+  font-size: 11px;
+  color: #FFFFFF;
+  background: rgba(24, 23, 22, 0.58);
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.detail-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.d-style {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+}
+.d-title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+}
+.d-ko {
+  margin: 2px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.d-key-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.ks-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ks-label {
+  font-size: 11px;
+  color: var(--muted);
+}
+.ks-val {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.d-desc {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.d-comp {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+.d-comp-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.d-comp-label { color: var(--muted); flex-shrink: 0; }
+.d-comp-val { text-align: right; font-weight: 500; }
+
+/* Color & Size pickers */
+.picker-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.picker-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.opt-pill {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.opt-pill:active { opacity: 0.75; }
+.opt-pill.active {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.opt-pill.sold {
+  background: var(--sold-bg);
+  color: var(--sold-ink);
+  border-color: transparent;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+/* 2. Spec table */
+.table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  min-width: 0;
+}
+
+table.spec-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 360px;
+}
+table.spec-tbl th,
+table.spec-tbl td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+  white-space: nowrap;
+}
+table.spec-tbl th:first-child,
+table.spec-tbl td:first-child {
+  text-align: left;
+  color: var(--muted);
+  font-weight: 500;
+  position: sticky;
+  left: 0;
+  background: var(--surface);
+}
+table.spec-tbl thead th {
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--surface-alt);
+}
+table.spec-tbl thead th:first-child {
+  background: var(--surface-alt);
+}
+table.spec-tbl tbody tr:last-child th,
+table.spec-tbl tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.spec-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.spec-empty {
+  padding: 18px;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* Stock matrix */
+.stock-strip {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.stock-badge {
+  font-size: 12px;
+  padding: 5px 10px;
+  background: var(--ok-bg);
+  color: var(--ok-ink);
+  font-weight: 500;
+}
+.stock-badge.out {
+  background: var(--sold-bg);
+  color: var(--sold-ink);
+  text-decoration: line-through;
+}
+
+/* 3. Recipient Form */
+.form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+.form-grid.has-owner {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 820px) {
+  .form-grid.has-owner {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 28px;
+    align-items: start;
+  }
+}
+
+.form-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.picked-summary {
+  background: var(--surface-alt);
+  padding: 12px 14px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.picked-summary img {
+  width: 52px;
+  height: 69px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+}
+.picked-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.picked-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.picked-opt {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.field label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.field input,
+.field textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 14px;
+  border-radius: 0;
+  outline: none;
+}
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--ink);
+}
+.field textarea {
+  min-height: 76px;
+  resize: vertical;
+}
+
+.row-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+}
+
+.submit-btn {
+  min-height: 50px;
+  width: 100%;
+  border: 0;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--sans);
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+}
+.submit-btn:disabled { opacity: 0.55; cursor: wait; }
+.submit-btn:active { opacity: 0.82; }
+
+.feedback {
+  font-size: 13px;
+  padding: 10px 12px;
+  display: none;
+}
+.feedback.ok {
+  display: block;
+  background: var(--ok-bg);
+  color: var(--ok-ink);
+}
+.feedback.err {
+  display: block;
+  background: var(--sold-bg);
+  color: var(--sold-ink);
+}
+
+.privacy-note {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Ledger / Owner-only Submissions */
+.ledger-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 20px;
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+}
+.ledger-box.visible { display: flex; }
+
+.ledger-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ledger-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+.ledger-badge {
+  font-size: 11px;
+  padding: 2px 7px;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 600;
+  margin-left: 6px;
+}
+.ledger-count {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.entry-empty {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 20px 0;
+  text-align: center;
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+}
+
+.entry-item {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.entry-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+.entry-recipient {
+  font-size: 14px;
+  font-weight: 600;
+}
+.entry-del {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  min-height: 32px;
+  padding: 0 6px;
+  cursor: pointer;
+}
+.entry-prod {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent);
+}
+.entry-addr {
+  font-size: 12.5px;
+  color: var(--muted);
+  word-break: keep-all;
+}
+.entry-memo {
+  font-size: 12px;
+  color: var(--ink);
+  border-left: 2px solid var(--line-strong);
+  padding-left: 8px;
+  margin-top: 2px;
+}
+.entry-time {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.ledger-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.sec-btn {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.sec-btn:active { opacity: 0.72; }
+
+.prompt-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(14, 13, 12, 0.92);
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 100%;
+  max-height: 86vh;
+  object-fit: contain;
+  display: block;
+}
+.lb-close {
+  position: fixed;
+  top: calc(14px + env(safe-area-inset-top));
+  right: 16px;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid rgba(255,255,255,0.4);
+  background: rgba(0,0,0,0.4);
+  color: #FFFFFF;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+footer.foot {
+  padding: 24px 0 12px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Passcode Gate */
+.gate-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.gate-overlay.hidden { display: none; }
+.gate-card {
+  width: 100%;
+  max-width: 360px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 36px 26px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+}
+.gate-brand {
+  font-family: var(--display);
+  font-size: 30px;
+  letter-spacing: 0.16em;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1;
+}
+.gate-sub {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.gate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+.gate-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  text-align: center;
+  letter-spacing: 0.04em;
+  border-radius: 0;
+  outline: none;
+}
+.gate-input:focus { border-color: var(--ink); }
+.gate-btn {
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+.gate-btn:active { opacity: 0.82; }
+.gate-err {
+  min-height: 18px;
+  font-size: 12.5px;
+  color: var(--sold-ink);
+  margin: 0;
+}
+body.locked { overflow: hidden; height: 100vh; }
+
+/* --- Enhanced navigation & view-switching UX --- */
+.cat-filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.cat-btn {
+  appearance: none; border: 1px solid var(--line, #DDD6CC); background: var(--surface, #FFF);
+  color: var(--ink, #1A1816); padding: 8px 13px; border-radius: 999px; font-size: 13px; font-weight: 500;
+  cursor: pointer; min-height: 40px; transition: all .15s ease;
+}
+.cat-btn.active { background: var(--ink, #1A1816); color: var(--bg, #F6F4F0); border-color: var(--ink, #1A1816); }
+.cat-btn.inf-chip { border-color: #C4A484; }
+.cat-btn.inf-chip.active { background: #6E4F3A; border-color: #6E4F3A; color: #FFF; }
+.p-inf-chip {
+  position: absolute; left: 8px; top: 8px; background: rgba(110,79,58,.92); color: #FFF;
+  font-size: 10px; font-weight: 700; padding: 3px 7px; border-radius: 999px; letter-spacing: .01em;
+}
+.detail-nav-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.back-list-btn {
+  appearance: none; border: 1px solid var(--line, #DDD6CC); background: var(--surface, #FFF);
+  color: var(--ink, #1A1816); padding: 9px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+  cursor: pointer; min-height: 42px;
+}
+.detail-cta-row { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.cta-primary {
+  flex: 1 1 180px; appearance: none; border: none; background: var(--ink, #1A1816); color: var(--bg, #F6F4F0);
+  padding: 13px 18px; border-radius: 12px; font-size: 14px; font-weight: 700; cursor: pointer; min-height: 48px;
+}
+.cta-secondary {
+  flex: 0 0 auto; appearance: none; border: 1px solid var(--line, #DDD6CC); background: transparent;
+  color: var(--ink, #1A1816); padding: 13px 16px; border-radius: 12px; font-size: 14px; font-weight: 600; cursor: pointer; min-height: 48px;
+}
+.fab-top {
+  position: fixed; right: 16px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 60;
+  width: 46px; height: 46px; border-radius: 999px; border: 1px solid var(--line, #DDD6CC);
+  background: var(--ink, #1A1816); color: var(--bg, #F6F4F0); font-size: 18px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0,0,0,.22); opacity: 0; pointer-events: none; transition: opacity .2s ease;
+}
+.fab-top.show { opacity: 1; pointer-events: auto; }
+body.view-list #sec-photos,
+body.view-list #sec-spec,
+body.view-list #sec-form { display: none; }
+body.view-detail #sec-products,
+body.view-detail #sec-form { display: none; }
+body.view-form #sec-products,
+body.view-form #sec-photos,
+body.view-form #sec-spec { display: none; }
+.cf-btn.inf-btn { border-color: #C4A484; font-weight: 700; }
+.cf-btn.inf-btn.active { background: #6E4F3A; border-color: #6E4F3A; color: #FFF; }
+.jump-bar { position: sticky; top: 0; z-index: 40; background: var(--bg, #F6F4F0); backdrop-filter: blur(8px); padding-top: 8px; padding-bottom: 8px; }
+@media (prefers-color-scheme: dark) {
+  .jump-bar { background: var(--bg, #141312); }
+  .cat-btn, .back-list-btn, .cta-secondary { background: #1F1D1A; border-color: #36322D; color: #F2ECE4; }
+  .cat-btn.active, .cta-primary, .fab-top { background: #F2ECE4; color: #141312; border-color: #F2ECE4; }
+}
+
+
+/* --- HACIE Christmas Winter Gift look & feel --- */
+:root {
+  --xmas-pine: #1E352B;
+  --xmas-pine-deep: #15261F;
+  --xmas-gold: #C2A36B;
+  --xmas-cream: #F7F4EC;
+  --xmas-card: #FCFBF8;
+}
+body {
+  background: var(--xmas-cream);
+}
+.gate-overlay {
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(194,163,107,0.18) 0%, transparent 50%),
+    radial-gradient(ellipse at 85% 100%, rgba(30,53,43,0.16) 0%, transparent 55%),
+    linear-gradient(180deg, #162820 0%, #1F362C 52%, #13221B 100%);
+}
+.gate-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(194,163,107,0.55);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.38);
+  padding: 40px 28px 34px;
+}
+.gate-season {
+  margin: 0 0 8px;
+  font-family: "Barlow Condensed", "Pretendard", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.24em;
+  color: #8F6F3A;
+  font-weight: 600;
+}
+.gate-brand {
+  color: var(--xmas-pine);
+  letter-spacing: 0.14em;
+}
+.gate-rule {
+  width: 36px;
+  height: 1px;
+  background: var(--xmas-gold);
+  margin: 14px auto 16px;
+}
+.gate-sub {
+  color: #46423B;
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+.gate-btn {
+  background: var(--xmas-pine);
+  color: #F7F4EC;
+  border: 1px solid var(--xmas-pine);
+}
+.masthead {
+  border-bottom: 1px solid rgba(194,163,107,0.45);
+  background: linear-gradient(180deg, rgba(30,53,43,0.06) 0%, transparent 100%);
+  padding-top: 22px;
+}
+.brand {
+  color: var(--xmas-pine);
+}
+.season-tag {
+  color: #8F6F3A;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+.jump-btn.active, .cat-btn.active, .cta-primary, .fab-top {
+  background: var(--xmas-pine);
+  border-color: var(--xmas-pine);
+  color: #F7F4EC;
+}
+@media (prefers-color-scheme: dark) {
+  body { background: #101613; }
+  .brand { color: #E8E0D1; }
+  .masthead { border-bottom-color: rgba(194,163,107,0.35); background: linear-gradient(180deg, rgba(194,163,107,0.08) 0%, transparent 100%); }
+  .jump-bar { background: #101613; }
+  .season-tag { color: #D4B883; }
+  .jump-btn.active, .cat-btn.active, .cta-primary, .fab-top {
+    background: #C2A36B; border-color: #C2A36B; color: #13221B;
+  }
+}
+
+</style>
+</head>
+<body class="locked">
+<div class="gate-overlay" id="gateOverlay" role="dialog" aria-modal="true" aria-label="초대 코드 입력">
+  <div class="gate-card">
+    <img src="og-christmas.jpg" alt="HACIE 크리스마스 윈터 기프트" style="width:100%;max-width:340px;height:auto;display:block;margin:0 auto 12px;border-radius:10px;">
+    <div class="gate-rule"></div>
+    <p class="gate-sub">원하시는 스타일과 사이즈·배송 정보를 남겨주세요.<br>전달받으신 입장 코드를 입력해 주세요.</p>
+    <form class="gate-form" id="gateForm" autocomplete="off">
+      <input class="gate-input" id="gateInput" type="password" placeholder="입장 코드" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+      <button class="gate-btn" type="submit">입장하기</button>
+      <p class="gate-err" id="gateErr"></p>
+    </form>
+  </div>
+</div>
+
+<div class="wrap" id="appWrap">
+  <header class="masthead">
+    <div class="masthead-top">
+      <h1 class="brand">HACIE</h1>
+      <span class="season-tag">26 Winter · Christmas Gift</span>
+    </div>
+    <p class="masthead-note">원하시는 스타일과 사이즈·배송 정보를 남겨주세요.</p>
+  </header>
+
+  <nav class="jump-bar" aria-label="화면 이동">
+    <button class="jump-btn active" type="button" data-view="list">목록 (35종)</button>
+    <button class="jump-btn" type="button" data-view="detail">선택 상품 상세</button>
+    <button class="jump-btn" type="button" data-view="form">발송 정보 입력</button>
+  </nav>
+
+  <!-- 0. 제품 -->
+  <section class="sec" id="sec-products">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="num">0</span>제품</h2>
+      <span class="sec-sub">총 35종 · 전 컬러 룩북 수록</span>
+    </div>
+    <div class="cat-filter-bar" id="catFilterBar"></div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- 1. 사진들 -->
+  <section class="sec" id="sec-photos">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="num">1</span>사진들</h2>
+      <span class="sec-sub">컬러 버튼을 눌러 색상별 룩북을 비교해 보세요 (사진 클릭 시 확대)</span>
+    </div>
+    <div class="detail-nav-top">
+      <button class="back-list-btn" type="button" id="backToListTop">← 전체 목록으로 (35종)</button>
+      <button class="back-list-btn" type="button" id="goFormTop">이 제품으로 신청하기 →</button>
+    </div>
+    <div class="selected-layout">
+      <div class="gallery-col">
+        <div class="color-filter-bar" id="colorFilterBar"></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+      <div class="detail-panel" id="detailPanel">
+        <div>
+          <div class="d-style" id="dStyle"></div>
+          <h3 class="d-title" id="dTitle"></h3>
+          <div class="d-ko" id="dKo"></div>
+        </div>
+
+        <div class="d-key-specs" id="dKeySpecs"></div>
+
+        <p class="d-desc" id="dDesc"></p>
+
+        <div class="picker-group">
+          <div class="picker-label">컬러 선택 (갤러리 연동)</div>
+          <div class="pill-row" id="colorRow"></div>
+        </div>
+
+        <div class="picker-group">
+          <div class="picker-label">사이즈 선택</div>
+          <div class="pill-row" id="sizeRow"></div>
+        </div>
+
+        <div class="detail-cta-row">
+          <button class="cta-secondary" type="button" id="backToListBot">← 다른 옷 보기</button>
+          <button class="cta-primary" type="button" id="goFormBot">이 제품으로 신청하기 →</button>
+        </div>
+        <div class="d-comp" id="dComp"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 사이즈 스팩 -->
+  <section class="sec" id="sec-spec">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="num">2</span>사이즈 스팩</h2>
+      <span class="sec-sub" id="specSub">단위: cm (측정 방법에 따라 오차 발생 가능)</span>
+    </div>
+    <div class="table-scroll" id="specTableWrap"></div>
+    <div class="stock-strip" id="stockStrip"></div>
+    <p class="spec-note">출고 안내: 평일 기준 약 1~3일 소요 (주말·공휴일 제외, CJ대한통운/롯데택배). 재고 소진 시 동일 라인 다른 컬러로 개별 안내드립니다.</p>
+  </section>
+
+  <!-- 3. 발송 받을 분들 입력 정보 -->
+  <section class="sec" id="sec-form">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="num">3</span>발송 받을 분들 입력 정보</h2>
+      <span class="sec-sub">입력하신 정보는 관리자(호스트)만 열람할 수 있습니다</span>
+    </div>
+    <div class="detail-nav-top">
+      <button class="back-list-btn" type="button" id="formBackDetail">← 상품 사진 다시 보기</button>
+      <button class="back-list-btn" type="button" id="formBackList">목록 (35종)</button>
+    </div>
+    <div class="form-grid" id="formGrid">
+      <form class="form-box" id="giftForm" novalidate>
+        <div class="picked-summary">
+          <img id="pickedThumb" src="" alt="선택한 제품">
+          <div class="picked-info">
+            <div class="picked-name" id="pickedName"></div>
+            <div class="picked-opt" id="pickedOpt"></div>
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="fName">받는 분 성함 *</label>
+            <input id="fName" type="text" placeholder="예: 김하은" required>
+          </div>
+          <div class="field">
+            <label for="fPhone">연락처 *</label>
+            <input id="fPhone" type="tel" placeholder="010-0000-0000" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="fAddr">배송지 주소 *</label>
+          <input id="fAddr" type="text" placeholder="도로명 주소 (예: 서울 서초구 서운로 00, 000동 0000호)" required>
+        </div>
+
+        <div class="field">
+          <label for="fMemo">요청사항 / 공동현관 비밀번호 / 축하 메시지</label>
+          <textarea id="fMemo" placeholder="배송 메모나 사이즈 고민 사항이 있다면 자유롭게 적어주세요."></textarea>
+        </div>
+
+        <p class="privacy-note">신청 정보는 호스트에게만 비공개로 전달되며, 다른 방문자에게는 표시되지 않습니다.</p>
+        <div class="feedback" id="formFeedback"></div>
+        <button class="submit-btn" id="submitBtn" type="submit">이 제품으로 선물 신청하기</button>
+      </form>
+
+    </div>
+  </section>
+
+  <footer class="foot">
+    HACIE · Private Winter Gift Lookbook · No Price Displayed
+  </footer>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button class="lb-close" type="button" id="lbClose" aria-label="닫기">×</button>
+  <img id="lbImg" src="" alt="제품 확대 사진">
+</div>
+
+<script src="media_1.js"></script>
+<script src="media_2.js"></script>
+<script src="media_3.js"></script>
+<script>
+const PRODUCTS = [
+  {
+    "id": "wc-309167650",
+    "styleTag": "26W 신상 · 패딩 · 리버시블 봄버",
+    "fillBadge": "패딩 충전재",
+    "lengthBadge": "숏 봄버",
+    "fitBadge": "인플루언서 PICK",
+    "fitNote": "인플루언서 PICK",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "LEOPARD FUR REVERSIBLE PADDING BOMBER",
+    "koName": "레오파드 퍼 리버시블 패딩 봄버",
+    "colors": [
+      "BEIGE",
+      "CHARCOAL"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "인플루언서 컷": [
+        {
+          "src": "api/img/inf_309167650_1",
+          "cap": "인플루언서 컷 · @INNI_ONNI"
+        }
+      ],
+      "룩북": [
+        {
+          "src": "api/img/wc_309167650_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_309167650_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_309167650_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_309167650_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_309167650_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_309167650_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "패딩 · 리버시블 봄버"
+      ],
+      [
+        "충전재/소재",
+        "패딩 충전재"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 309167650"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "BEIGE · CHARCOAL"
+      ]
+    ]
+  },
+  {
+    id: "detachable-long",
+    styleTag: "26W 신상 · 롱 · 탈부착 후드 코트",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 108~109cm (롱)",
+    fitBadge: "",
+    fitNote: "야상 롱 코트 · 허리 스트링",
+    seasonNote: "한겨울 방한 · 후드 탈부착",
+    enName: "DETACHABLE HOOD GOOSE DOWN LONG COAT",
+    koName: "탈부착 후드 구스다운 롱 코트",
+    colors: ["BLACK"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "BLACK": [
+        { src: "api/img/detachable-long_black_1", cap: "BLACK · 전신 정면" },
+        { src: "api/img/detachable-long_black_2", cap: "BLACK · 전신 측면" },
+        { src: "api/img/detachable-long_black_3", cap: "BLACK · 오픈/클로징" }
+      ]
+    },
+    desc: "은은한 광택의 나일론 소재를 사용한 롱 야상형 구스다운 코트입니다. 후드 탈부착으로 다양한 무드를 낼 수 있고, 칼라 안쪽의 부드러운 배색 소재와 허리 드로우 스트링이 돋보입니다.",
+    comp: [
+      ["겉감", "나일론 100%"],
+      ["안감", "나일론 100%"],
+      ["충전재", "구스다운 (솜털 80%, 깃털 20%)"]
+    ],
+    specs: [
+      ["총기장", "108", "109"],
+      ["어깨", "50", "51"],
+      ["가슴둘레", "118", "122"],
+      ["허리둘레", "118", "122"],
+      ["소매기장", "57.5", "58.5"]
+    ]
+  },
+  {
+    id: "dia-comfort",
+    styleTag: "26W 신상 · 미디 힙커버 · 다이아 퀼팅",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 83~84cm (미디)",
+    fitBadge: "오버핏",
+    fitNote: "여유 오버핏 · 허리 스트링",
+    seasonNote: "한겨울 데일리 · 풍성한 후드",
+    enName: "DIA QUILTING GOOSE DOWN COMFORT JACKET",
+    koName: "다이아 퀼팅 구스다운 컴포트 후드 자켓",
+    colors: ["IVORY", "MOCHA", "BLACK"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "IVORY": [
+        { src: "api/img/dia-comfort_ivory_1", cap: "IVORY · 전신" },
+        { src: "api/img/dia-comfort_ivory_2", cap: "IVORY · 뒷모습" },
+        { src: "api/img/dia-comfort_ivory_3", cap: "IVORY · 상반신" }
+      ],
+      "MOCHA": [
+        { src: "api/img/dia-comfort_mocha_1", cap: "MOCHA · 전신" },
+        { src: "api/img/dia-comfort_mocha_2", cap: "MOCHA · 상반신" }
+      ],
+      "BLACK": [
+        { src: "api/img/dia-comfort_black_1", cap: "BLACK · 전신" },
+        { src: "api/img/dia-comfort_black_2", cap: "BLACK · 상반신" },
+        { src: "api/img/dia-comfort_black_3", cap: "BLACK · 반측면" }
+      ]
+    },
+    desc: "입체적인 다이아몬드 퀼팅과 넉넉한 후드로 목선을 포근하게 감싸줍니다. 2-WAY 지퍼와 안쪽 허리 드로우 스트링, 뒤 허리 밴딩으로 여유롭고 볼륨 있는 실루엣이 자연스럽게 살아납니다.",
+    comp: [
+      ["겉감", "폴리에스터 100%"],
+      ["안감", "폴리에스터 100%"],
+      ["충전재", "구스다운 (솜털 80%, 깃털 20%)"]
+    ],
+    specs: [
+      ["총기장", "83", "84"],
+      ["어깨", "63", "64"],
+      ["가슴둘레", "136", "140"],
+      ["허리둘레", "126", "130"],
+      ["소매기장", "51.5", "52.5"]
+    ]
+  },
+  {
+    "id": "wc-309167647",
+    "styleTag": "26W 신상 · 구스다운 · 레더 믹스",
+    "fillBadge": "구스다운",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "인플루언서 PICK",
+    "fitNote": "인플루언서 PICK",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "FAUX FUR LEATHER GOOSE DOWN JACKET",
+    "koName": "페이크퍼 레더 구스다운 자켓",
+    "colors": [
+      "BROWN",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "인플루언서 컷": [
+        {
+          "src": "api/img/inf_309167647_1",
+          "cap": "인플루언서 컷 · @__AENG___"
+        },
+        {
+          "src": "api/img/inf_309167647_2",
+          "cap": "인플루언서 컷 · @ROSEUNGJU"
+        },
+        {
+          "src": "api/img/inf_309167647_3",
+          "cap": "인플루언서 컷 · @NUJHOEY"
+        }
+      ],
+      "룩북": [
+        {
+          "src": "api/img/wc_309167647_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_309167647_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_309167647_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_309167647_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_309167647_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_309167647_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 레더 믹스"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 309167647"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "BROWN · BLACK"
+      ]
+    ]
+  },
+  {
+    id: "hooded-short",
+    styleTag: "26W 신상 · 크롭 숏 · 경량 후드",
+    fillBadge: "덕다운 90:10",
+    lengthBadge: "총장 55.5~56.5cm (크롭)",
+    fitBadge: "",
+    fitNote: "슬림·크롭 핏",
+    seasonNote: "가을~초겨울 · 이너 레이어드",
+    enName: "HOODED LIGHT DOWN SHORT JACKET",
+    koName: "후드 경량 덕다운 숏 자켓",
+    colors: ["IVORY", "BROWN", "BLACK"],
+    sizes: ["S", "M", "L"],
+    soldOut: [],
+    colorImages: {
+      "인플루언서 컷": [{"src": "api/img/inf_309167646_1", "cap": "인플루언서 컷 · @ROSEUNGJU"}],
+      "IVORY": [
+        { src: "api/img/hooded-short_ivory_1", cap: "IVORY · 전신" },
+        { src: "api/img/hooded-short_ivory_2", cap: "IVORY · 상반신" },
+        { src: "api/img/hooded-short_ivory_3", cap: "IVORY · 클로즈업" }
+      ],
+      "BROWN": [
+        { src: "api/img/hooded-short_brown_1", cap: "BROWN · 전신" },
+        { src: "api/img/hooded-short_brown_2", cap: "BROWN · 상반신" }
+      ],
+      "BLACK": [
+        { src: "api/img/hooded-short_black_1", cap: "BLACK · 전신" },
+        { src: "api/img/hooded-short_black_2", cap: "BLACK · 상반신" },
+        { src: "api/img/hooded-short_black_3", cap: "BLACK · 측면" }
+      ]
+    },
+    desc: "경쾌한 스티치 라인과 크롭한 기장감이 돋보이는 경량 덕다운 자켓입니다. 밑단·후드 드로우 스트링으로 핏을 조절할 수 있고 앞·뒷면 세미 오토 클로징 지퍼 포켓으로 실용성까지 챙겼습니다.",
+    comp: [
+      ["겉감", "나일론 100%"],
+      ["안감", "나일론 100%"],
+      ["충전재", "덕다운 (솜털 90%, 깃털 10%)"]
+    ],
+    specs: [
+      ["총기장", "55.5", "56.5", "56.5"],
+      ["어깨", "42", "43", "44"],
+      ["가슴둘레", "96", "100", "104"],
+      ["밑단둘레", "98", "102", "106"],
+      ["소매기장", "64", "65", "65"]
+    ]
+  },
+  {
+    id: "button-short",
+    styleTag: "26W 신상 · 숏 · 미니멀 구스",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 60~61cm (숏)",
+    fitBadge: "",
+    fitNote: "볼륨 숏 핏 · 논퀼팅",
+    seasonNote: "겨울 데일리 · 와이드 칼라",
+    enName: "BUTTON DETAIL GOOSE DOWN SHORT JACKET",
+    koName: "버튼 디테일 구스다운 숏 자켓",
+    colors: ["KHAKI BROWN", "BLACK"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "인플루언서 컷": [{"src": "api/img/inf_309167645_1", "cap": "인플루언서 컷 · @__AENG___"}, {"src": "api/img/inf_309167645_2", "cap": "인플루언서 컷 · @ROSEUNGJU"}],
+      "KHAKI BROWN": [
+        { src: "api/img/button-short_khaki-brown_1", cap: "KHAKI BROWN · 전신" },
+        { src: "api/img/button-short_khaki-brown_2", cap: "KHAKI BROWN · 상반신" },
+        { src: "api/img/button-short_khaki-brown_3", cap: "KHAKI BROWN · 클로즈업" }
+      ],
+      "BLACK": [
+        { src: "api/img/button-short_black_1", cap: "BLACK · 전신" },
+        { src: "api/img/button-short_black_2", cap: "BLACK · 상반신" }
+      ]
+    },
+    desc: "겉으로 보이는 스티치 라인을 최소화해 미니멀하고 페미닌한 인상을 주는 숏 구스다운입니다. 입체적인 빅 칼라와 2-WAY 지퍼·버튼 클로징, 소매·밑단 밴딩이 자연스러운 볼륨감을 만듭니다.",
+    comp: [
+      ["겉감", "나일론 75%, 면 25%"],
+      ["안감", "폴리에스터 100%"],
+      ["충전재", "구스다운 (솜털 80%, 깃털 20%)"]
+    ],
+    specs: [
+      ["총기장", "60", "61"],
+      ["어깨", "55", "56"],
+      ["가슴둘레", "128", "132"],
+      ["밑단둘레", "124", "128"],
+      ["소매기장", "58", "59"]
+    ]
+  },
+  {
+    "id": "wc-308890316",
+    "styleTag": "26W 신상 · 패딩 · 워크 자켓",
+    "fillBadge": "패딩 충전재",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "인플루언서 PICK",
+    "fitNote": "인플루언서 PICK",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "SYNTHETIC SUEDE PADDED WORK JACKET",
+    "koName": "스웨이드 패딩 워크 자켓",
+    "colors": [
+      "BROWN",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "인플루언서 컷": [
+        {
+          "src": "api/img/inf_308890316_1",
+          "cap": "인플루언서 컷 · @IM_HYEONZZU"
+        }
+      ],
+      "룩북": [
+        {
+          "src": "api/img/wc_308890316_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_308890316_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_308890316_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_308890316_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_308890316_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_308890316_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "패딩 · 워크 자켓"
+      ],
+      [
+        "충전재/소재",
+        "패딩 충전재"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 308890316"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "BROWN · BLACK"
+      ]
+    ]
+  },
+  {
+    id: "fox-drawstring-goose",
+    styleTag: "26W 리오더 · 하프 · 폭스퍼 드로우스트링",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 77.5~78.5cm (미디)",
+    fitBadge: "",
+    fitNote: "여유 미디 핏 · 허리 벨트",
+    seasonNote: "한겨울 보온 · RDS 구스다운",
+    enName: "FOX FUR HOODED DRAW STRING GOOSE DOWN JUMPER",
+    koName: "폭스퍼 후드 드로우스트링 구스다운 점퍼 (1차 리오더)",
+    colors: ["KHAKI", "BLACK"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "인플루언서 컷": [{"src": "api/img/inf_307593200_1", "cap": "인플루언서 컷 · @JOOOTEREST"}],
+      "KHAKI": [
+        { src: "api/img/fox-drawstring-goose_khaki_1", cap: "KHAKI · 전신" },
+        { src: "api/img/fox-drawstring-goose_khaki_2", cap: "KHAKI · 상반신" }
+      ],
+      "BLACK": [
+        { src: "api/img/fox-drawstring-goose_black_1", cap: "BLACK · 전신" },
+        { src: "api/img/fox-drawstring-goose_black_2", cap: "BLACK · 상반신" }
+      ]
+    },
+    desc: "힙을 넉넉히 덮는 미디 기장의 야상형 구스다운 점퍼입니다. 풍성한 폭스퍼 후드와 허리 타이 벨트, 안쪽 스트링으로 캐주얼과 포멀한 느낌 모두 연출할 수 있습니다.",
+    comp: [
+      ["충전재", "RDS 구스다운 (솜털 80%, 깃털 20%)"],
+      ["디테일", "폭스퍼 후드 · 허리 타이 벨트 · 안쪽 스트링"]
+    ],
+    specs: [
+      ["총기장", "77.5", "78.5"],
+      ["어깨", "57", "58"],
+      ["가슴둘레", "116", "120"],
+      ["밑단둘레", "136", "140"],
+      ["소매기장", "54", "55"]
+    ]
+  },
+  {
+    id: "fox-belted",
+    styleTag: "26W 리오더 · 하프 · 폭스퍼 벨티드",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 67~68cm (하프)",
+    fitBadge: "",
+    fitNote: "슬림 벨티드 · 탈부착 퍼",
+    seasonNote: "한겨울 보온 · 베스트셀러",
+    enName: "FOX FUR BELTED GOOSE DOWN",
+    koName: "폭스퍼 벨티드 구스다운 점퍼",
+    colors: ["IVORY", "CHARCOAL", "BLACK"],
+    sizes: ["S", "M", "L"],
+    soldOut: [],
+    colorImages: {
+      "인플루언서 컷": [{"src": "api/img/inf_307463098_1", "cap": "인플루언서 컷 · @INNI_ONNI"}, {"src": "api/img/inf_307463098_2", "cap": "인플루언서 컷 · @NUJHOEY"}, {"src": "api/img/inf_307463098_3", "cap": "인플루언서 컷 · @EOLIRA"}],
+      "IVORY": [
+        { src: "api/img/fox-belted_ivory_1", cap: "IVORY · 전신" },
+        { src: "api/img/fox-belted_ivory_2", cap: "IVORY · 상반신" },
+        { src: "api/img/fox-belted_ivory_3", cap: "IVORY · 야외 1" }
+      ],
+      "CHARCOAL": [
+        { src: "api/img/fox-belted_charcoal_1", cap: "CHARCOAL · 전신" },
+        { src: "api/img/fox-belted_charcoal_2", cap: "CHARCOAL · 상반신" },
+        { src: "api/img/fox-belted_charcoal_3", cap: "CHARCOAL · 퍼 클로즈업" }
+      ],
+      "BLACK": [
+        { src: "api/img/fox-belted_black_1", cap: "BLACK · 전신" },
+        { src: "api/img/fox-belted_black_2", cap: "BLACK · 상반신" },
+        { src: "api/img/fox-belted_black_3", cap: "BLACK · 반측면" }
+      ]
+    },
+    desc: "탈부착 가능한 밀도 높은 폭스퍼로 고급스러운 분위기를 완성한 하시에 베스트셀러 구스다운입니다. 탈착 벨트와 허리 스트링, 소맷단 니트 마감으로 한겨울에도 슬림하면서 따뜻하게 입기 좋습니다.",
+    comp: [
+      ["겉감", "폴리에스터 100%"],
+      ["안감", "폴리에스터 100%"],
+      ["충전재", "구스다운 (솜털 80%, 깃털 20%)"]
+    ],
+    specs: [
+      ["총기장", "67", "68", "68"],
+      ["어깨", "41", "42", "43"],
+      ["가슴둘레", "102", "106", "110"],
+      ["밑단둘레", "122", "126", "130"],
+      ["소매기장", "60", "61", "61"]
+    ]
+  },
+  {
+    "id": "wc-306157328",
+    "styleTag": "26W 재발매 · 구스다운 · 벨트 파카",
+    "fillBadge": "구스다운",
+    "lengthBadge": "오버핏 파카",
+    "fitBadge": "오버핏",
+    "fitNote": "오버핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "OVER FIT GOOSE DOWN BELT PARKA",
+    "koName": "오버핏 구스다운 벨트 파카",
+    "colors": [
+      "LIGHT KHAKI",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306157328_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306157328_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306157328_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306157328_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306157328_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306157328_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 벨트 파카"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306157328"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "LIGHT KHAKI · BLACK"
+      ]
+    ]
+  },
+  {
+    id: "cozy-luster-puffer",
+    styleTag: "26W 재발매 · 숏 · 글로시 푸퍼 덕다운",
+    fillBadge: "덕다운 80:20",
+    lengthBadge: "총장 62~63cm (숏)",
+    fitBadge: "",
+    fitNote: "여유 숏 핏 · 하이넥",
+    seasonNote: "겨울 데일리 · RDS 덕다운",
+    enName: "COZY LUSTER DOWN PUFFER JACKET",
+    koName: "코지 러스터 덕다운 푸퍼 자켓",
+    colors: ["SKYBLUE", "BLACK", "IVORY"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "SKYBLUE": [
+        { src: "api/img/cozy-luster-puffer_skyblue_1", cap: "SKYBLUE · 전신" },
+        { src: "api/img/cozy-luster-puffer_skyblue_2", cap: "SKYBLUE · 상반신" }
+      ],
+      "BLACK": [
+        { src: "api/img/cozy-luster-puffer_black_1", cap: "BLACK · 전신" },
+        { src: "api/img/cozy-luster-puffer_black_2", cap: "BLACK · 상반신" }
+      ],
+      "IVORY": [
+        { src: "api/img/cozy-luster-puffer_ivory_1", cap: "IVORY · 전신" },
+        { src: "api/img/cozy-luster-puffer_ivory_2", cap: "IVORY · 상반신" }
+      ]
+    },
+    desc: "은은한 광택감(러스터)이 매력적인 하이넥 덕다운 푸퍼 자켓입니다. 밑단 스트링과 볼륨 있는 칼라로 경쾌한 겨울 룩을 연출할 수 있고 스카이블루·블랙·아이보리 3가지 컬러로 준비됐습니다.",
+    comp: [
+      ["충전재", "RDS 덕다운 (솜털 80%, 깃털 20%)"],
+      ["디테일", "하이넥 · 은은한 광택 · 밑단 스트링"]
+    ],
+    specs: [
+      ["총기장", "62", "63"],
+      ["어깨", "39", "40"],
+      ["가슴둘레", "113", "117"],
+      ["밑단둘레", "143", "147"],
+      ["소매기장", "62", "63"]
+    ]
+  },
+  {
+    "id": "wc-303596758",
+    "styleTag": "26W 재발매 · 구스다운 · 후드 숏/미디",
+    "fillBadge": "구스다운",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "FOX FUR HOODED GOOSE DOWN JACKET",
+    "koName": "폭스퍼 후드 구스다운 자켓",
+    "colors": [
+      "IVORY",
+      "CHARCOAL",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_303596758_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_303596758_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_303596758_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_303596758_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_303596758_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_303596758_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 후드 숏/미디"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 303596758"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY · CHARCOAL · BLACK"
+      ]
+    ]
+  },
+  {
+    "id": "wc-303596724",
+    "styleTag": "26W 재발매 · 구스다운 · 판초",
+    "fillBadge": "구스다운",
+    "lengthBadge": "판초",
+    "fitBadge": "인플루언서 PICK",
+    "fitNote": "인플루언서 PICK",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "FOX FUR GOOSE DOWN PONCHO",
+    "koName": "폭스퍼 구스다운 판초",
+    "colors": [
+      "IVORY"
+    ],
+    "sizes": [
+      "FREE"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "인플루언서 컷": [
+        {
+          "src": "api/img/inf_303596724_1",
+          "cap": "인플루언서 컷 · @__AENG___"
+        }
+      ],
+      "룩북": [
+        {
+          "src": "api/img/wc_303596724_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_303596724_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_303596724_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_303596724_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_303596724_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_303596724_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 판초"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 303596724"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "FREE"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY"
+      ]
+    ]
+  },
+  {
+    id: "fox-hooded-long",
+    styleTag: "25W · 롱 · 폭스퍼 후드 야상",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 107~108cm (롱)",
+    fitBadge: "오버핏",
+    fitNote: "여유 오버핏 · 허리 스트링",
+    seasonNote: "한겨울 방한 · S기준 다운 약 230g",
+    enName: "FOX FUR HOODED GOOSE DOWN LONG JUMPER",
+    koName: "폭스퍼 후드 구스다운 롱 점퍼 (오버핏)",
+    colors: ["BLACK - SILVER FUR", "BLACK - MIDNIGHT FUR"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "BLACK - SILVER FUR": [
+        { src: "api/img/fox-hooded-long_black-silver_1", cap: "SILVER FUR · 전신" },
+        { src: "api/img/fox-hooded-long_black-silver_2", cap: "SILVER FUR · 상반신" },
+        { src: "api/img/fox-hooded-long_black-silver_3", cap: "SILVER FUR · 클로즈업" }
+      ],
+      "BLACK - MIDNIGHT FUR": [
+        { src: "api/img/fox-hooded-long_black-midnight_1", cap: "MIDNIGHT FUR · 전신" },
+        { src: "api/img/fox-hooded-long_black-midnight_2", cap: "MIDNIGHT FUR · 착장" },
+        { src: "api/img/fox-hooded-long_black-midnight_3", cap: "MIDNIGHT FUR · 측면" }
+      ]
+    },
+    desc: "오버핏 실루엣의 롱 야상 구스다운 점퍼입니다. 풍성한 리얼 폭스퍼(실버/미드나잇) 후드와 허리·밑단 스트링으로 체형에 맞게 멋스럽게 연출할 수 있으며, 한겨울용 보온성을 갖췄습니다.",
+    comp: [
+      ["겉감 / 안감", "폴리에스터 100%"],
+      ["퍼(FUR)", "폭스퍼 100%"],
+      ["충전재", "구스다운 (솜털 80%, 깃털 20%)"],
+      ["다운량", "S사이즈 기준 약 230g"]
+    ],
+    specs: [
+      ["총기장", "107", "108"],
+      ["가슴둘레", "127", "132"],
+      ["밑단둘레", "152", "157"],
+      ["뒷목점~소매", "81.5", "83"]
+    ]
+  },
+  {
+    id: "heavy-dumpling",
+    styleTag: "25W · 하프 · 후드 푸퍼 덕다운",
+    fillBadge: "덕다운 80:20",
+    lengthBadge: "힙커버 하프 (두꺼운 보온)",
+    fitBadge: "오버사이즈",
+    fitNote: "오버사이즈 · 허리 드로우 스트링",
+    seasonNote: "한겨울 보온 · 추천 S(44~55) / M(66~77)",
+    enName: "HEAVY DUMPLING DOWN JUMPER",
+    koName: "헤비 덤플링 후드 덕다운 점퍼",
+    colors: ["BLUE GREY", "KHAKI BROWN", "NAVY BLACK"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "BLUE GREY": [
+        { src: "api/img/heavy-dumpling_blue-grey_1", cap: "BLUE GREY · 전신" },
+        { src: "api/img/heavy-dumpling_blue-grey_2", cap: "BLUE GREY · 상반신" }
+      ],
+      "KHAKI BROWN": [
+        { src: "api/img/heavy-dumpling_khaki-brown_1", cap: "KHAKI BROWN · 전신" },
+        { src: "api/img/heavy-dumpling_khaki-brown_2", cap: "KHAKI BROWN · 상반신" },
+        { src: "api/img/heavy-dumpling_khaki-brown_3", cap: "KHAKI BROWN · 뒷모습" }
+      ],
+      "NAVY BLACK": [
+        { src: "api/img/heavy-dumpling_navy-black_1", cap: "NAVY BLACK · 전신" },
+        { src: "api/img/heavy-dumpling_navy-black_2", cap: "NAVY BLACK · 상반신" }
+      ]
+    },
+    desc: "파이핑 디테일로 캐주얼하면서도 세련된 무드를 주는 두툼한 후드 푸퍼 덕다운 점퍼입니다. 웨이스트 드로우 스트링과 아웃포켓, 소매 안쪽 이밴드로 활동성과 보온성을 모두 챙겼습니다.",
+    comp: [
+      ["겉감 / 안감", "폴리에스터 100%"],
+      ["충전재", "덕다운 (솜털 80%, 깃털 20%)"],
+      ["사이즈 팁", "44~55(S) / 66~77(M) · 오버사이즈"]
+    ],
+    specs: []
+  },
+  {
+    id: "high-neck-long",
+    styleTag: "25W · 롱 · 하이넥 벨티드 퀼팅",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 111.5~112.5cm (롱)",
+    fitBadge: "",
+    fitNote: "정사이즈 · 벨티드 롱 코트",
+    seasonNote: "한겨울 방한 · 면 혼방 매트",
+    enName: "HIGH NECK BELTED GOOSE DOWN LONG COAT",
+    koName: "하이넥 벨티드 구스다운 롱 코트",
+    colors: ["LIGHT KHAKI", "DARK GREY"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "LIGHT KHAKI": [
+        { src: "api/img/high-neck-long_light-khaki_1", cap: "LIGHT KHAKI · 전신" },
+        { src: "api/img/high-neck-long_light-khaki_2", cap: "LIGHT KHAKI · 정면" }
+      ],
+      "DARK GREY": [
+        { src: "api/img/high-neck-long_dark-grey_1", cap: "DARK GREY · 제품 정면" },
+        { src: "api/img/high-neck-long_dark-grey_2", cap: "DARK GREY · 제품 뒷면" }
+      ]
+    },
+    desc: "고급스러운 다이아 퀼팅과 하이넥 칼라, 허리 벨트로 여성스러운 라인을 살린 롱 구스다운 코트입니다. 면 혼방 매트한 겉감으로 단정하고 우아한 겨울 룩을 완성합니다.",
+    comp: [
+      ["겉감", "면 58%, 나일론 42%"],
+      ["안감", "폴리에스터 100%"],
+      ["충전재", "구스다운 (솜털 80%, 깃털 20%)"]
+    ],
+    specs: [
+      ["총기장", "111.5", "112.5"],
+      ["어깨", "42", "43"],
+      ["가슴둘레", "114", "119"],
+      ["밑단둘레", "137", "142"],
+      ["소매기장", "59.5", "59.5"]
+    ]
+  },
+  {
+    "id": "wc-307593205",
+    "styleTag": "25W · 구스다운 · 폴드 카라",
+    "fillBadge": "구스다운",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "FOLD COLLAR GOOSE DOWN JUMPER",
+    "koName": "폴드 카라 구스다운 점퍼",
+    "colors": [
+      "IVORY",
+      "BROWN",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_307593205_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_307593205_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_307593205_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_307593205_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_307593205_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_307593205_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 폴드 카라"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 307593205"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY · BROWN · BLACK"
+      ]
+    ]
+  },
+  {
+    "id": "wc-307593202",
+    "styleTag": "25W · 구스다운 · 숄 카라 롱",
+    "fillBadge": "구스다운",
+    "lengthBadge": "롱 코트",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "SHAWL COLLAR GOOSE DOWN COAT",
+    "koName": "숄 카라 구스다운 코트",
+    "colors": [
+      "IVORY",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_307593202_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_307593202_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_307593202_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_307593202_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_307593202_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_307593202_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 숄 카라 롱"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 307593202"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY · BLACK"
+      ]
+    ]
+  },
+  {
+    "id": "wc-307593199",
+    "styleTag": "25W · 패딩 · 리버시블",
+    "fillBadge": "패딩 충전재",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "인플루언서 PICK",
+    "fitNote": "인플루언서 PICK",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "(2차 리오더) REVERSIBLE FAUX FUR PADDED JUMPER",
+    "koName": "리버시블 페이크퍼 패딩 점퍼",
+    "colors": [
+      "KHAKI"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "인플루언서 컷": [
+        {
+          "src": "api/img/inf_307593199_1",
+          "cap": "인플루언서 컷 · @SORUBIIIII"
+        }
+      ],
+      "룩북": [
+        {
+          "src": "api/img/wc_307593199_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_307593199_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_307593199_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_307593199_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_307593199_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_307593199_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "패딩 · 리버시블"
+      ],
+      [
+        "충전재/소재",
+        "패딩 충전재"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 307593199"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "KHAKI"
+      ]
+    ]
+  },
+  {
+    "id": "wc-306668496",
+    "styleTag": "25SS · 패딩 · 블랙 퀼팅",
+    "fillBadge": "패딩 충전재",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "EMBROIDERY QUILTED PADDING JACKET",
+    "koName": "자수 퀼티드 패딩 자켓",
+    "colors": [
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306668496_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306668496_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306668496_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306668496_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306668496_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306668496_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "패딩 · 블랙 퀼팅"
+      ],
+      [
+        "충전재/소재",
+        "패딩 충전재"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306668496"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "BLACK"
+      ]
+    ]
+  },
+  {
+    "id": "wc-306146259",
+    "styleTag": "25W · 구스다운 · 트렌치 롱",
+    "fillBadge": "구스다운",
+    "lengthBadge": "롱 코트",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "CLOUD TRENCH GOOSE DOWN COAT",
+    "koName": "클라우드 트렌치 구스다운 코트",
+    "colors": [
+      "IVORY",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306146259_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306146259_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306146259_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306146259_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306146259_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306146259_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 트렌치 롱"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306146259"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY · BLACK"
+      ]
+    ]
+  },
+  {
+    "id": "wc-306105655",
+    "styleTag": "25W · 패딩 · 퀼팅",
+    "fillBadge": "패딩 충전재",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "CASHMERE QUILTED PADDING JACKET",
+    "koName": "캐시미어 퀼티드 패딩 자켓",
+    "colors": [
+      "CAMEL",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306105655_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306105655_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306105655_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306105655_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306105655_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306105655_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "패딩 · 퀼팅"
+      ],
+      [
+        "충전재/소재",
+        "패딩 충전재"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306105655"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "CAMEL · BLACK"
+      ]
+    ]
+  },
+  {
+    id: "collarless",
+    styleTag: "25W · 미들 · 카라리스 퀼팅",
+    fillBadge: "폴리에스터 패딩 100%",
+    lengthBadge: "총장 62~63cm (미들)",
+    fitBadge: "",
+    fitNote: "여유 오버핏 · 허리 스트링",
+    seasonNote: "간절기~초겨울 · 레이어드용",
+    enName: "COLLARLESS QUILTED PADDING JACKET",
+    koName: "카라리스 퀼팅 패딩 자켓 (1차 리오더)",
+    colors: ["CREAM", "BLACK"],
+    sizes: ["S", "M", "L"],
+    soldOut: ["BLACK/L"],
+    colorImages: {
+      "인플루언서 컷": [{"src": "api/img/inf_306105653_1", "cap": "인플루언서 컷 · @BINXXE_"}],
+      "CREAM": [
+        { src: "api/img/collarless_cream_1", cap: "CREAM · 전신" },
+        { src: "api/img/collarless_cream_2", cap: "CREAM · 상반신" },
+        { src: "api/img/collarless_cream_3", cap: "CREAM · 클로즈업" }
+      ],
+      "BLACK": [
+        { src: "api/img/collarless_black_1", cap: "BLACK · 전신 1" },
+        { src: "api/img/collarless_black_2", cap: "BLACK · 전신 2" },
+        { src: "api/img/collarless_black_3", cap: "BLACK · 상반신" }
+      ]
+    },
+    desc: "광택이 은은하게 흐르는 소재와 하이브 퀼팅이 고급스러운 카라리스 패딩 자켓입니다. 소매단·허리 양옆 스트링으로 체형에 맞게 조절할 수 있고 가볍게 걸치기 좋습니다.",
+    comp: [
+      ["겉감", "폴리에스터 100%"],
+      ["안감", "폴리에스터 100%"],
+      ["충전재", "폴리에스터 100% (패딩 · 다운 아님)"]
+    ],
+    specs: [
+      ["총기장", "62", "63", "63"],
+      ["어깨", "50", "51", "52"],
+      ["가슴둘레", "130", "134", "138"],
+      ["허리둘레", "130", "134", "138"],
+      ["밑단둘레", "133", "137", "141"],
+      ["소매기장", "55", "56", "56"],
+      ["소매통", "43.5", "45", "46.5"],
+      ["소매부리", "33", "34", "35"]
+    ]
+  },
+  {
+    "id": "wc-306105649",
+    "styleTag": "25W · 구스다운 · 스카이블루",
+    "fillBadge": "구스다운",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "IRREGULAR STITCHED GOOSE DOWN JACKET",
+    "koName": "이레귤러 스티치 구스다운 자켓",
+    "colors": [
+      "SKYBLUE"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306105649_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306105649_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306105649_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306105649_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306105649_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306105649_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 스카이블루"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306105649"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "SKYBLUE"
+      ]
+    ]
+  },
+  {
+    "id": "wc-306105645",
+    "styleTag": "25W · 덕다운 · 베스트",
+    "fillBadge": "덕다운",
+    "lengthBadge": "베스트",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "RUFFLE STRING DETAIL DUCK DOWN VEST",
+    "koName": "러플 스트링 덕다운 베스트",
+    "colors": [
+      "IVORY",
+      "BEIGE",
+      "BLACK"
+    ],
+    "sizes": [
+      "FREE"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306105645_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306105645_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306105645_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306105645_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306105645_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306105645_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "덕다운 · 베스트"
+      ],
+      [
+        "충전재/소재",
+        "덕다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306105645"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "FREE"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY · BEIGE · BLACK"
+      ]
+    ]
+  },
+  {
+    "id": "wc-303596201",
+    "styleTag": "25W 리오더 · 경량 다운 · 예약배송 옵션",
+    "fillBadge": "덕다운/구스다운",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "예약배송 옵션",
+    "fitNote": "예약배송 옵션",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "(9차 리오더) CASHMERE COLLAR LIGHT DOWN JACKET",
+    "koName": "캐시미어 카라 경량 다운 자켓",
+    "colors": [
+      "IVORY",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "인플루언서 컷": [
+        {
+          "src": "api/img/inf_303596201_1",
+          "cap": "인플루언서 컷 · @JOOOTEREST"
+        }
+      ],
+      "룩북": [
+        {
+          "src": "api/img/wc_303596201_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_303596201_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_303596201_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_303596201_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_303596201_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_303596201_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "경량 다운 · 예약배송 옵션"
+      ],
+      [
+        "충전재/소재",
+        "덕다운/구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 303596201"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY · BLACK"
+      ]
+    ]
+  },
+  {
+    "id": "wc-303596164",
+    "styleTag": "25W · 패딩 · 데일리 자켓",
+    "fillBadge": "패딩 충전재",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "EMBROIDERY PADDING JACKET",
+    "koName": "자수 포인트 패딩 자켓",
+    "colors": [
+      "IVORY",
+      "KHAKI",
+      "BLACK"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_303596164_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_303596164_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_303596164_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_303596164_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_303596164_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_303596164_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "패딩 · 데일리 자켓"
+      ],
+      [
+        "충전재/소재",
+        "패딩 충전재"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 303596164"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY · KHAKI · BLACK"
+      ]
+    ]
+  },
+  {
+    id: "fox-belted-refurb",
+    styleTag: "24FW · 하프 · 폭스퍼 벨티드 (S/M/L)",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 68.5~70.5cm (하프)",
+    fitBadge: "세미오버",
+    fitNote: "세미오버 · 탈부착 폭스퍼",
+    seasonNote: "한겨울 보온 · S기준 다운 약 206g",
+    enName: "FOX FUR BELTED GOOSE DOWN JACKET",
+    koName: "폭스퍼 벨티드 구스다운 자켓",
+    colors: ["IVORY", "BLACK"],
+    sizes: ["S", "M", "L"],
+    soldOut: [],
+    colorImages: {
+      "IVORY": [
+        { src: "api/img/fox-belted-refurb_ivory_1", cap: "IVORY · 전신" },
+        { src: "api/img/fox-belted-refurb_ivory_2", cap: "IVORY · 상반신" },
+        { src: "api/img/fox-belted-refurb_ivory_3", cap: "IVORY · 퍼 클로즈업" }
+      ],
+      "BLACK": [
+        { src: "api/img/fox-belted-refurb_black_1", cap: "BLACK · 전신" },
+        { src: "api/img/fox-belted-refurb_black_2", cap: "BLACK · 상반신" }
+      ]
+    },
+    desc: "두꺼운 두께감의 세미오버 폭스퍼 벨티드 구스다운 자켓입니다. 탈부착 가능한 100% 폭스퍼 후드와 허리 벨트로 실루엣 조절이 가능하며, 아이보리·블랙 두 컬러로 구성돼 있습니다.",
+    comp: [
+      ["겉감 / 안감", "폴리에스터 100%"],
+      ["퍼(FUR)", "폭스퍼 100% (탈부착 가능)"],
+      ["충전재", "구스다운 (솜털 80%, 깃털 20%)"],
+      ["다운량", "S사이즈 기준 약 206g"]
+    ],
+    specs: [
+      ["총기장", "68.5", "69.5", "70.5"],
+      ["어깨", "40", "41", "42"],
+      ["가슴둘레", "101.5", "105.5", "109.5"],
+      ["허리둘레", "85", "89", "93"],
+      ["밑단둘레", "131", "135", "139"],
+      ["소매기장", "60", "61", "62"],
+      ["소매통", "38", "39.5", "41"],
+      ["소매부리", "32", "33", "34"]
+    ]
+  },
+  {
+    id: "gold-button-goose",
+    styleTag: "24FW · 미디 · 다이아 퀼팅 골드버클",
+    fillBadge: "구스다운 80:20",
+    lengthBadge: "총장 73.5~74.5cm (미디)",
+    fitBadge: "",
+    fitNote: "정사이즈 · 탈부착 폭스퍼",
+    seasonNote: "한겨울 보온 · S기준 다운 약 230g",
+    enName: "GOLD BUTTON GOOSE DOWN JACKET",
+    koName: "골드 버튼 다이아 퀼팅 구스다운 자켓",
+    colors: ["IVORY", "BLACK"],
+    sizes: ["S", "M", "L"],
+    soldOut: [],
+    colorImages: {
+      "IVORY": [
+        { src: "api/img/gold-button-goose_ivory_1", cap: "IVORY · 상반신" },
+        { src: "api/img/gold-button-goose_ivory_2", cap: "IVORY · 클로즈업" }
+      ],
+      "BLACK": [
+        { src: "api/img/gold-button-goose_black_1", cap: "BLACK · 야외 전신" },
+        { src: "api/img/gold-button-goose_black_2", cap: "BLACK · 정면" },
+        { src: "api/img/gold-button-goose_black_3", cap: "BLACK · 뒷모습" }
+      ]
+    },
+    desc: "고급스러운 다이아몬드 퀼팅과 골드 버클 벨트, 탈부착 폭스퍼 후드가 어우러진 하프 구스다운 자켓입니다. S사이즈 기준 약 230g의 넉넉한 구스다운으로 한겨울까지 따뜻합니다.",
+    comp: [
+      ["겉감 / 안감", "폴리에스터 100%"],
+      ["배색", "아크릴 70%, 폴리 23%, PU 7%"],
+      ["퍼(FUR)", "폭스퍼 100% (탈부착 가능)"],
+      ["충전재", "구스다운 (솜털 80%, 깃털 20%)"],
+      ["다운량", "S사이즈 기준 약 230g"]
+    ],
+    specs: [
+      ["총기장", "73.5", "74.5", "74.5"],
+      ["어깨", "42", "43", "44"],
+      ["가슴둘레", "108", "112", "116"],
+      ["허리둘레", "104", "108", "112"],
+      ["밑단둘레", "122", "126", "130"],
+      ["소매기장", "59", "60", "60"],
+      ["소매통", "40", "41.5", "43"],
+      ["소매부리", "20", "21", "22"]
+    ]
+  },
+  {
+    "id": "wc-306157338",
+    "styleTag": "24FW · 구스다운 · 롱 파카",
+    "fillBadge": "구스다운",
+    "lengthBadge": "롱 파카",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "FOX FUR TRIM GOOSE DOWN LONG PARKA",
+    "koName": "폭스퍼 트림 구스다운 롱 파카",
+    "colors": [
+      "BLUE GREY",
+      "CHARCOAL"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306157338_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306157338_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306157338_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306157338_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306157338_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306157338_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 롱 파카"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306157338"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "BLUE GREY · CHARCOAL"
+      ]
+    ]
+  },
+  {
+    "id": "wc-306157286",
+    "styleTag": "24FW · 구스다운 · 후드 베스트",
+    "fillBadge": "구스다운",
+    "lengthBadge": "오버핏 베스트",
+    "fitBadge": "오버핏",
+    "fitNote": "오버핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "OVERSIZE GOOSE DOWN HOODED VEST",
+    "koName": "오버사이즈 구스다운 후드 베스트",
+    "colors": [
+      "SKYBLUE",
+      "NAVY BLACK"
+    ],
+    "sizes": [
+      "FREE"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306157286_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306157286_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306157286_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306157286_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306157286_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306157286_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 후드 베스트"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306157286"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "FREE"
+      ],
+      [
+        "컬러 옵션",
+        "SKYBLUE · NAVY BLACK"
+      ]
+    ]
+  },
+  {
+    "id": "wc-306105647",
+    "styleTag": "24FW · 덕다운 · 베스트",
+    "fillBadge": "덕다운",
+    "lengthBadge": "베스트",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "GLOSSY DUCK DOWN VEST",
+    "koName": "글로시 덕다운 베스트",
+    "colors": [
+      "IVORY"
+    ],
+    "sizes": [
+      "FREE"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_306105647_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_306105647_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_306105647_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_306105647_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_306105647_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_306105647_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "덕다운 · 베스트"
+      ],
+      [
+        "충전재/소재",
+        "덕다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 306105647"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "FREE"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY"
+      ]
+    ]
+  },
+  {
+    "id": "wc-303596778",
+    "styleTag": "24FW · 구스다운 · 시어링 롱",
+    "fillBadge": "구스다운",
+    "lengthBadge": "롱 코트",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "SHEARLING COLLAR GOOSE DOWN LONG COAT",
+    "koName": "시어링 카라 구스다운 롱 코트",
+    "colors": [
+      "IVORY"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_303596778_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_303596778_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_303596778_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_303596778_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_303596778_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_303596778_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 시어링 롱"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 303596778"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "IVORY"
+      ]
+    ]
+  },
+  {
+    "id": "wc-303596276",
+    "styleTag": "24FW · 구스다운 · 네이비",
+    "fillBadge": "구스다운",
+    "lengthBadge": "상세 사이즈 문의",
+    "fitBadge": "",
+    "fitNote": "정사이즈 / 여유 핏",
+    "seasonNote": "겨울 시즌 · W컨셉 등록 상품",
+    "enName": "KNIT ACCENT GOOSE DOWN JACKET",
+    "koName": "니트 포인트 구스다운 자켓",
+    "colors": [
+      "NAVY"
+    ],
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "soldOut": [],
+    "colorImages": {
+      "룩북": [
+        {
+          "src": "api/img/wc_303596276_1",
+          "cap": "LOOKBOOK · 1"
+        },
+        {
+          "src": "api/img/wc_303596276_2",
+          "cap": "LOOKBOOK · 2"
+        },
+        {
+          "src": "api/img/wc_303596276_3",
+          "cap": "LOOKBOOK · 3"
+        },
+        {
+          "src": "api/img/wc_303596276_4",
+          "cap": "LOOKBOOK · 4"
+        },
+        {
+          "src": "api/img/wc_303596276_5",
+          "cap": "LOOKBOOK · 5"
+        },
+        {
+          "src": "api/img/wc_303596276_6",
+          "cap": "LOOKBOOK · 6"
+        }
+      ]
+    },
+    "desc": "W컨셉 하시에 공식 등록 상품입니다. 상단 인플루언서 착장 및 룩북 사진으로 핏·무드를 확인하신 뒤 원하시는 컬러와 사이즈를 선택해 주세요. (실시간 재고는 발송 전 최종 확인 후 안내드립니다.)",
+    "comp": [
+      [
+        "카테고리",
+        "구스다운 · 네이비"
+      ],
+      [
+        "충전재/소재",
+        "구스다운"
+      ],
+      [
+        "출처",
+        "W컨셉 상품번호 303596276"
+      ]
+    ],
+    "specs": [
+      [
+        "사이즈 옵션",
+        "S · M"
+      ],
+      [
+        "컬러 옵션",
+        "NAVY"
+      ]
+    ]
+  },
+  {
+    id: "dia-fox-long",
+    styleTag: "23FW · 롱 · 다이아 퀼팅 폭스퍼 코트",
+    fillBadge: "그레이구스 80:20",
+    lengthBadge: "총장 102~103cm (롱)",
+    fitBadge: "",
+    fitNote: "정사이즈 · 탈부착 폭스퍼",
+    seasonNote: "한겨울 보온 · 벨티드 롱 코트",
+    enName: "DIAMOND QUILTING FOX FUR LONG COAT",
+    koName: "다이아몬드 퀼팅 폭스퍼 롱 코트",
+    colors: ["TAN BROWN", "BLACK"],
+    sizes: ["S", "M"],
+    soldOut: [],
+    colorImages: {
+      "TAN BROWN": [
+        { src: "api/img/dia-fox-long_tan-brown_1", cap: "TAN BROWN · 전신" },
+        { src: "api/img/dia-fox-long_tan-brown_2", cap: "TAN BROWN · 상반신" }
+      ],
+      "BLACK": [
+        { src: "api/img/dia-fox-long_black_1", cap: "BLACK · 제품 정면" },
+        { src: "api/img/dia-fox-long_black_2", cap: "BLACK · 제품 뒷면" }
+      ]
+    },
+    desc: "슬림한 허리 벨트 라인과 입체 다이아 퀼팅이 돋보이는 롱 구스다운 코트입니다. 탈부착 가능한 100% 폭스퍼 칼라로 격식 있는 자리와 데일리 모두 활용하기 좋습니다.",
+    comp: [
+      ["겉감 / 안감", "폴리에스터 100%"],
+      ["퍼(FUR)", "폭스퍼 100% (탈부착 가능)"],
+      ["충전재", "그레이구스 (솜털 80%, 깃털 20%)"]
+    ],
+    specs: [
+      ["총기장", "102", "103"],
+      ["어깨", "40", "41"],
+      ["가슴둘레", "100", "104"],
+      ["밑단둘레", "142", "146"],
+      ["소매기장", "60.5", "61.5"],
+      ["소매통", "41", "42.5"],
+      ["소매부리", "33", "34"]
+    ]
+  }
+];
+
+(function resolveMedia(){
+  var M = window.HACIE_MEDIA || {};
+  PRODUCTS.forEach(function(p){
+    if (!p.colorImages) return;
+    Object.keys(p.colorImages).forEach(function(c){
+      p.colorImages[c].forEach(function(img){
+        if (img.src && img.src.indexOf("api/img/") === 0) {
+          var k = img.src.slice(8);
+          if (M[k]) img.src = M[k];
+        }
+      });
+    });
+  });
+})();
+
+
+let currentId = sessionStorage.getItem("hacie_cur_prod") || PRODUCTS[0].id;
+if (!PRODUCTS.some(p => p.id === currentId)) currentId = PRODUCTS[0].id;
+
+let currentColor = "";
+let currentSize = "";
+let galleryFilter = "ALL";
+
+function getProd(id) {
+  return PRODUCTS.find(p => p.id === id) || PRODUCTS[0];
+}
+
+function isSold(prod, color, size) {
+  return prod.soldOut.includes(color + "/" + size);
+}
+
+function getAllImages(prod) {
+  const TARGET = 6;
+  const ci = prod.colorImages || {};
+  const infRaw = (ci["인플루언서 컷"] || []).map(item => ({ color: "인플루언서 컷", ...item }));
+  const infPicked = infRaw.slice(0, 2);
+  const needLookbook = Math.max(0, TARGET - infPicked.length);
+
+  const colorKeys = Object.keys(ci).filter(k => k !== "인플루언서 컷" && (ci[k] || []).length > 0);
+  const lbPicked = [];
+  if (colorKeys.length > 0) {
+    const ptrs = {};
+    colorKeys.forEach(k => { ptrs[k] = 0; });
+    while (lbPicked.length < needLookbook) {
+      let added = false;
+      for (let i = 0; i < colorKeys.length && lbPicked.length < needLookbook; i++) {
+        const k = colorKeys[i];
+        const arr = ci[k] || [];
+        if (ptrs[k] < arr.length) {
+          lbPicked.push({ color: k, ...arr[ptrs[k]] });
+          ptrs[k]++;
+          added = true;
+        }
+      }
+      if (!added) break;
+    }
+  }
+  return infPicked.concat(lbPicked);
+}
+
+function getCoverSrc(prod, color) {
+  const ci = prod.colorImages || {};
+  if (color && ci[color] && ci[color].length) return ci[color][0].src;
+  const nonInf = Object.keys(ci).filter(k => k !== "인플루언서 컷" && (ci[k] || []).length > 0);
+  if (nonInf.length) return ci[nonInf[0]][0].src;
+  if (ci["인플루언서 컷"] && ci["인플루언서 컷"].length) return ci["인플루언서 컷"][0].src;
+  return "";
+}
+
+function syncDefaultOptions(prod) {
+  if (!prod.colors.includes(currentColor)) {
+    currentColor = prod.colors[0];
+  }
+  if (!prod.sizes.includes(currentSize) || isSold(prod, currentColor, currentSize)) {
+    const avail = prod.sizes.find(s => !isSold(prod, currentColor, s));
+    currentSize = avail || prod.sizes[0];
+  }
+}
+
+function el(tag, cls, text) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+
+let currentCat = "ALL";
+let currentView = "list";
+
+function getCat(p) {
+  const st = (p.styleTag || "");
+  if (st.includes("하의") || st.includes("스커트") || st.includes("팬츠") || st.includes("스코트")) return "BOTTOM";
+  if (st.includes("베스트") || st.includes("판초")) return "VEST";
+  if (st.includes("패딩") && !st.includes("구스") && !st.includes("덕다운")) return "PAD";
+  return "DOWN";
+}
+
+function hasInfluencer(p) {
+  return !!(p.colorImages && p.colorImages["인플루언서 컷"] && p.colorImages["인플루언서 컷"].length);
+}
+
+function setView(view, opts) {
+  opts = opts || {};
+  currentView = view;
+  document.body.classList.remove("view-list", "view-detail", "view-form");
+  document.body.classList.add("view-" + view);
+  document.querySelectorAll(".jump-btn[data-view]").forEach(b => {
+    b.classList.toggle("active", b.dataset.view === view);
+  });
+  if (opts.updateHash !== false) {
+    if (view === "list") history.replaceState(null, "", "#/");
+    else if (view === "detail") history.replaceState(null, "", "#/p/" + encodeURIComponent(currentId));
+    else if (view === "form") history.replaceState(null, "", "#/form/" + encodeURIComponent(currentId));
+  }
+  if (opts.scrollTop !== false) window.scrollTo({ top: 0, behavior: "smooth" });
+  if (view === "form") renderPickedSummary();
+  if (view === "detail") renderSelected();
+}
+
+function applyHashRoute() {
+  const h = (location.hash || "").replace(/^#\/?/, "");
+  if (h.startsWith("p/")) {
+    const pid = decodeURIComponent(h.slice(2));
+    const found = PRODUCTS.find(x => x.id === pid);
+    if (found) {
+      currentId = found.id;
+      currentColor = found.colors[0];
+      galleryFilter = "ALL";
+      syncDefaultOptions(found);
+      renderProducts();
+      renderSelected();
+      setView("detail", { updateHash: false, scrollTop: true });
+      return;
+    }
+  } else if (h.startsWith("form")) {
+    const parts = h.split("/");
+    if (parts[1]) {
+      const found = PRODUCTS.find(x => x.id === decodeURIComponent(parts[1]));
+      if (found) { currentId = found.id; syncDefaultOptions(found); }
+    }
+    setView("form", { updateHash: false, scrollTop: true });
+    return;
+  }
+  setView("list", { updateHash: false, scrollTop: false });
+}
+
+function renderCatBar() {
+  const bar = document.getElementById("catFilterBar");
+  if (!bar) return;
+  bar.replaceChildren();
+  const defs = [
+    ["ALL", "전체 (" + PRODUCTS.length + ")", ""],
+    ["INF", "인플루언서 컷 (" + PRODUCTS.filter(hasInfluencer).length + ")", "inf-chip"],
+    ["DOWN", "구스/덕다운 (" + PRODUCTS.filter(p => getCat(p) === "DOWN").length + ")", ""],
+    ["PAD", "패딩 자켓/점퍼 (" + PRODUCTS.filter(p => getCat(p) === "PAD").length + ")", ""],
+    ["VEST", "베스트·판초 (" + PRODUCTS.filter(p => getCat(p) === "VEST").length + ")", ""],
+  ];
+  defs.forEach(([key, label, cls]) => {
+    const b = el("button", "cat-btn" + (cls ? " " + cls : "") + (currentCat === key ? " active" : ""), label);
+    b.type = "button";
+    b.addEventListener("click", () => {
+      currentCat = key;
+      renderCatBar();
+      renderProducts();
+    });
+    bar.appendChild(b);
+  });
+}
+
+function filteredProducts() {
+  if (currentCat === "ALL") return PRODUCTS;
+  if (currentCat === "INF") return PRODUCTS.filter(hasInfluencer);
+  return PRODUCTS.filter(p => getCat(p) === currentCat);
+}
+
+function renderProducts() {
+  renderCatBar();
+  const grid = document.getElementById("productGrid");
+  grid.replaceChildren();
+  filteredProducts().forEach(p => {
+    const btn = el("button", "p-card" + (p.id === currentId ? " selected" : ""));
+    btn.type = "button";
+    btn.addEventListener("click", () => {
+      currentId = p.id;
+      sessionStorage.setItem("hacie_cur_prod", currentId);
+      currentColor = p.colors[0];
+      galleryFilter = "ALL";
+      syncDefaultOptions(p);
+      renderProducts();
+      renderSelected();
+      setView("detail", { updateHash: true, scrollTop: true });
+    });
+
+    const tw = el("div", "p-thumb-wrap");
+    const img = document.createElement("img");
+    img.src = getCoverSrc(p);
+    img.alt = p.koName;
+    img.loading = "lazy";
+    tw.appendChild(img);
+
+    if (hasInfluencer(p)) {
+      tw.appendChild(el("span", "p-inf-chip", "인플루언서 컷"));
+    }
+
+    const totalOpts = p.colors.length * p.sizes.length;
+    const availOpts = totalOpts - p.soldOut.length;
+    const chip = el("span", "p-stock-chip", p.soldOut.length === 0 ? "전 옵션 가능" : availOpts + "/" + totalOpts + " 가능");
+    tw.appendChild(chip);
+
+    const chk = el("span", "p-check", "✓");
+    tw.appendChild(chk);
+
+    const meta = el("div", "p-meta");
+    meta.appendChild(el("span", "p-style", p.styleTag));
+    meta.appendChild(el("span", "p-name", p.koName));
+
+    const tags = el("div", "p-tags");
+    tags.appendChild(el("span", "p-tag fill", p.fillBadge));
+    if (p.fitBadge) tags.appendChild(el("span", "p-tag fit", p.fitBadge));
+    tags.appendChild(el("span", "p-tag", p.lengthBadge));
+    meta.appendChild(tags);
+
+    const photoCount = getAllImages(p).length;
+    meta.appendChild(el("span", "p-colors", p.colors.join(" · ") + " · " + (hasInfluencer(p) ? "인풀+룩북 " : "룩북 ") + photoCount + "컷"));
+
+    btn.appendChild(tw);
+    btn.appendChild(meta);
+    grid.appendChild(btn);
+  });
+}
+
+function renderSelected() {
+  const p = getProd(currentId);
+  syncDefaultOptions(p);
+
+  const cfb = document.getElementById("colorFilterBar");
+  cfb.replaceChildren();
+  const _allN = getAllImages(p).length; const allBtn = el("button", "cf-btn" + (galleryFilter === "ALL" ? " active" : ""), (hasInfluencer(p) ? "전체 균형 (" : "전체 사진 (") + _allN + "컷)");
+  allBtn.type = "button";
+  allBtn.addEventListener("click", () => {
+    galleryFilter = "ALL";
+    renderSelected();
+  });
+  cfb.appendChild(allBtn);
+
+  if (hasInfluencer(p)) {
+    const icnt = p.colorImages["인플루언서 컷"].length;
+    const ib = el("button", "cf-btn inf-btn" + (galleryFilter === "인플루언서 컷" ? " active" : ""), "인플루언서 컷 (" + icnt + ")");
+    ib.type = "button";
+    ib.addEventListener("click", () => {
+      galleryFilter = "인플루언서 컷";
+      renderSelected();
+    });
+    cfb.appendChild(ib);
+  }
+
+  Object.keys(p.colorImages || {}).forEach(c => {
+    if (c === "인플루언서 컷") return;
+    const cnt = (p.colorImages[c] || []).length;
+    const b = el("button", "cf-btn" + (galleryFilter === c ? " active" : ""), c + " (" + cnt + ")");
+    b.type = "button";
+    b.addEventListener("click", () => {
+      galleryFilter = c;
+      if (p.colors.includes(c)) currentColor = c;
+      if (isSold(p, currentColor, currentSize)) {
+        const nextAvail = p.sizes.find(s => !isSold(p, currentColor, s));
+        if (nextAvail) currentSize = nextAvail;
+      }
+      renderSelected();
+      renderPickedSummary();
+    });
+    cfb.appendChild(b);
+  });
+
+  const gg = document.getElementById("galleryGrid");
+  gg.replaceChildren();
+  const shots = galleryFilter === "ALL"
+    ? getAllImages(p)
+    : (p.colorImages[galleryFilter] || []).map(item => ({ color: galleryFilter, ...item }));
+
+  shots.forEach(imgObj => {
+    const b = el("button", "g-shot");
+    b.type = "button";
+    const img = document.createElement("img");
+    img.src = imgObj.src;
+    img.alt = p.koName + " " + imgObj.cap;
+    img.loading = "lazy";
+    b.appendChild(img);
+    const cap = el("span", "g-cap");
+    cap.appendChild(el("span", "", imgObj.cap));
+    b.appendChild(cap);
+    b.addEventListener("click", () => {
+      document.getElementById("lbImg").src = imgObj.src;
+      document.getElementById("lightbox").classList.add("open");
+    });
+    gg.appendChild(b);
+  });
+
+  document.getElementById("dStyle").textContent = p.styleTag;
+  document.getElementById("dTitle").textContent = p.enName;
+  document.getElementById("dKo").textContent = p.koName;
+
+  const ks = document.getElementById("dKeySpecs");
+  ks.replaceChildren();
+  [
+    ["충전재", p.fillBadge],
+    ["기장감", p.lengthBadge],
+    ["실루엣 / 핏", p.fitNote],
+    ["추천 시기", p.seasonNote]
+  ].forEach(([lbl, val]) => {
+    const cell = el("div", "ks-cell");
+    cell.appendChild(el("span", "ks-label", lbl));
+    cell.appendChild(el("span", "ks-val", val));
+    ks.appendChild(cell);
+  });
+
+  document.getElementById("dDesc").textContent = p.desc;
+
+  const cr = document.getElementById("colorRow");
+  cr.replaceChildren();
+  p.colors.forEach(c => {
+    const pill = el("button", "opt-pill" + (c === currentColor ? " active" : ""), c);
+    pill.type = "button";
+    pill.addEventListener("click", () => {
+      currentColor = c;
+      galleryFilter = c;
+      if (isSold(p, currentColor, currentSize)) {
+        const nextAvail = p.sizes.find(s => !isSold(p, currentColor, s));
+        if (nextAvail) currentSize = nextAvail;
+      }
+      renderSelected();
+      renderPickedSummary();
+    });
+    cr.appendChild(pill);
+  });
+
+  const sr = document.getElementById("sizeRow");
+  sr.replaceChildren();
+  p.sizes.forEach(s => {
+    const sold = isSold(p, currentColor, s);
+    const pill = el("button", "opt-pill" + (sold ? " sold" : (s === currentSize ? " active" : "")), sold ? s + " (품절)" : s);
+    pill.type = "button";
+    pill.disabled = sold;
+    pill.addEventListener("click", () => {
+      if (sold) return;
+      currentSize = s;
+      renderSelected();
+      renderPickedSummary();
+    });
+    sr.appendChild(pill);
+  });
+
+  const dc = document.getElementById("dComp");
+  dc.replaceChildren();
+  p.comp.forEach(([k, v]) => {
+    const row = el("div", "d-comp-row");
+    row.appendChild(el("span", "d-comp-label", k));
+    row.appendChild(el("span", "d-comp-val", v));
+    dc.appendChild(row);
+  });
+
+  document.getElementById("specSub").textContent = p.koName + " · 단위 cm";
+  const tw = document.getElementById("specTableWrap");
+  tw.replaceChildren();
+  if (!p.specs || p.specs.length === 0) {
+    tw.appendChild(el("div", "spec-empty", "상세 치수표는 브랜드 이미지 내 미기재 상품입니다. 기본 권장 사이즈: S (44~55) / M (66~77) · 여유 있는 오버사이즈 핏."));
+  } else {
+    const tbl = el("table", "spec-tbl");
+    const thead = document.createElement("thead");
+    const hr = document.createElement("tr");
+    hr.appendChild(el("th", "", "측정 항목"));
+    p.sizes.forEach(s => hr.appendChild(el("th", "", s)));
+    thead.appendChild(hr);
+    tbl.appendChild(thead);
+
+    const tbody = document.createElement("tbody");
+    p.specs.forEach(rowArr => {
+      const tr = document.createElement("tr");
+      rowArr.forEach((cell, i) => {
+        tr.appendChild(el(i === 0 ? "th" : "td", "", i === 0 ? cell : cell + "cm"));
+      });
+      tbody.appendChild(tr);
+    });
+    tbl.appendChild(tbody);
+    tw.appendChild(tbl);
+  }
+
+  const ss = document.getElementById("stockStrip");
+  ss.replaceChildren();
+  p.colors.forEach(c => {
+    p.sizes.forEach(s => {
+      const sold = isSold(p, c, s);
+      ss.appendChild(el("span", "stock-badge" + (sold ? " out" : ""), c + " / " + s + (sold ? " 품절" : " 가능")));
+    });
+  });
+
+  renderPickedSummary();
+}
+
+function renderPickedSummary() {
+  const p = getProd(currentId);
+  document.getElementById("pickedThumb").src = getCoverSrc(p, currentColor);
+  document.getElementById("pickedName").textContent = p.koName;
+  document.getElementById("pickedOpt").textContent = "선택 옵션: " + currentColor + " / " + currentSize + " · " + p.fillBadge;
+}
+
+// Form submission -> private Google Form (responses visible only to the host)
+const GIFT_FORM_ACTION = "https://docs.google.com/forms/d/e/1FAIpQLSciPiY1Hly7KL5qf_Nt9ZqYZUOzRu2Z1rx-D5IGs4NGHFpX8g/formResponse";
+const GIFT_FORM_ENTRY = {
+  name: "entry.717796491",
+  phone: "entry.67320137",
+  addr: "entry.1299245977",
+  product: "entry.422204911",
+  color: "entry.244871664",
+  size: "entry.1308968930",
+  memo: "entry.966433137"
+};
+
+document.getElementById("giftForm").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const fb = document.getElementById("formFeedback");
+  const btn = document.getElementById("submitBtn");
+  const p = getProd(currentId);
+  const name = document.getElementById("fName").value.trim();
+  const phone = document.getElementById("fPhone").value.trim();
+  const addr = document.getElementById("fAddr").value.trim();
+  const memo = document.getElementById("fMemo").value.trim();
+
+  if (!name || !phone || !addr) {
+    fb.className = "feedback err";
+    fb.textContent = "받는 분 성함, 연락처, 배송지 주소를 모두 입력해 주세요.";
+    return;
+  }
+  if (isSold(p, currentColor, currentSize)) {
+    fb.className = "feedback err";
+    fb.textContent = "선택하신 컬러/사이즈는 현재 품절입니다. 다른 옵션을 선택해 주세요.";
+    return;
+  }
+
+  btn.disabled = true;
+  fb.className = "feedback";
+  try {
+    const body = new URLSearchParams();
+    body.set(GIFT_FORM_ENTRY.name, name);
+    body.set(GIFT_FORM_ENTRY.phone, phone);
+    body.set(GIFT_FORM_ENTRY.addr, addr);
+    body.set(GIFT_FORM_ENTRY.product, p.koName + " (" + p.id + ")");
+    body.set(GIFT_FORM_ENTRY.color, currentColor);
+    body.set(GIFT_FORM_ENTRY.size, currentSize);
+    body.set(GIFT_FORM_ENTRY.memo, memo);
+
+    await fetch(GIFT_FORM_ACTION, { method: "POST", mode: "no-cors", body });
+    await new Promise(r => setTimeout(r, 400));
+
+    document.getElementById("fName").value = "";
+    document.getElementById("fPhone").value = "";
+    document.getElementById("fAddr").value = "";
+    document.getElementById("fMemo").value = "";
+
+    fb.className = "feedback ok";
+    fb.textContent = name + " 님의 선물 신청(" + p.koName + " · " + currentColor + "/" + currentSize + ")이 비공개로 접수되었습니다.";
+  } catch (err) {
+    fb.className = "feedback err";
+    fb.textContent = "접수에 실패했습니다. 인터넷 연결을 확인하신 뒤 다시 신청해 주세요.";
+  } finally {
+    btn.disabled = false;
+  }
+});
+
+// Passcode gate (case-insensitive)
+const PASSCODE = "thankyoualways";
+const GATE_SESSION_KEY = "hacie_gift_unlocked_v1";
+
+function unlockGate() {
+  document.getElementById("gateOverlay").classList.add("hidden");
+  document.body.classList.remove("locked");
+}
+
+if (sessionStorage.getItem(GATE_SESSION_KEY) === "1") {
+  unlockGate();
+}
+
+document.getElementById("gateForm").addEventListener("submit", (ev) => {
+  ev.preventDefault();
+  const val = document.getElementById("gateInput").value.trim().toLowerCase();
+  const err = document.getElementById("gateErr");
+  if (val === PASSCODE) {
+    sessionStorage.setItem(GATE_SESSION_KEY, "1");
+    err.textContent = "";
+    unlockGate();
+  } else {
+    err.textContent = "입장 코드가 일치하지 않습니다. 다시 확인해 주세요.";
+    document.getElementById("gateInput").select();
+  }
+});
+
+// Jump bar navigation
+document.querySelectorAll(".jump-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".jump-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    const target = document.getElementById(btn.dataset.target);
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+});
+
+// Lightbox close
+const lb = document.getElementById("lightbox");
+document.getElementById("lbClose").addEventListener("click", () => lb.classList.remove("open"));
+lb.addEventListener("click", (e) => { if (e.target === lb) lb.classList.remove("open"); });
+
+renderProducts();
+renderSelected();
+</script>
+<button class="fab-top" id="fabTop" type="button" aria-label="맨 위로">↑</button>
+
+<script>
+(function initNavUX(){
+  document.querySelectorAll(".jump-btn[data-view]").forEach(btn => {
+    btn.addEventListener("click", () => setView(btn.dataset.view));
+  });
+  const bind = (id, fn) => { const x = document.getElementById(id); if (x) x.addEventListener("click", fn); };
+  bind("backToListTop", () => setView("list"));
+  bind("backToListBot", () => setView("list"));
+  bind("formBackList", () => setView("list"));
+  bind("goFormTop", () => setView("form"));
+  bind("goFormBot", () => setView("form"));
+  bind("formBackDetail", () => setView("detail"));
+  window.addEventListener("hashchange", applyHashRoute);
+  const fab = document.getElementById("fabTop");
+  if (fab) {
+    fab.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    window.addEventListener("scroll", () => {
+      fab.classList.toggle("show", window.scrollY > 260);
+    }, { passive: true });
+  }
+  applyHashRoute();
+})();
+</script>
+
+</body>
+</html>
