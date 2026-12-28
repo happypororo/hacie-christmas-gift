@@ -514,6 +514,13 @@ body {
   text-decoration: line-through;
   cursor: not-allowed;
 }
+.opt-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+  box-shadow: inset 0 0 0 1px rgba(128, 128, 128, 0.45);
+}
 
 /* 2. Spec table */
 .table-scroll {
@@ -1684,12 +1691,14 @@ const PRODUCTS = [
     "koName": "폭스퍼 후드 구스다운 자켓",
     "colors": [
       "IVORY",
-      "CHARCOAL",
+      "MINT",
       "BLACK"
     ],
     "sizes": [
       "S",
-      "M"
+      "M",
+      "L",
+      "XL"
     ],
     "soldOut": [],
     "colorImages": {
@@ -1738,11 +1747,11 @@ const PRODUCTS = [
     "specs": [
       [
         "사이즈 옵션",
-        "S · M"
+        "S · M · L · XL"
       ],
       [
         "컬러 옵션",
-        "IVORY · CHARCOAL · BLACK"
+        "IVORY · MINT · BLACK"
       ]
     ]
   },
@@ -1908,7 +1917,7 @@ const PRODUCTS = [
     "koName": "폴드 카라 구스다운 점퍼",
     "colors": [
       "IVORY",
-      "BROWN",
+      "DARK BROWN",
       "BLACK"
     ],
     "sizes": [
@@ -1966,7 +1975,7 @@ const PRODUCTS = [
       ],
       [
         "컬러 옵션",
-        "IVORY · BROWN · BLACK"
+        "IVORY · DARK BROWN · BLACK"
       ]
     ]
   },
@@ -2466,11 +2475,13 @@ const PRODUCTS = [
     "koName": "러플 스트링 덕다운 베스트",
     "colors": [
       "IVORY",
-      "BEIGE",
+      "SKY MINT",
       "BLACK"
     ],
     "sizes": [
-      "FREE"
+      "S",
+      "M",
+      "L"
     ],
     "soldOut": [],
     "colorImages": {
@@ -2519,11 +2530,11 @@ const PRODUCTS = [
     "specs": [
       [
         "사이즈 옵션",
-        "FREE"
+        "S · M · L"
       ],
       [
         "컬러 옵션",
-        "IVORY · BEIGE · BLACK"
+        "IVORY · SKY MINT · BLACK"
       ]
     ]
   },
@@ -2618,7 +2629,7 @@ const PRODUCTS = [
     "koName": "자수 포인트 패딩 자켓",
     "colors": [
       "IVORY",
-      "KHAKI",
+      "BLUE GREY",
       "BLACK"
     ],
     "sizes": [
@@ -2676,7 +2687,7 @@ const PRODUCTS = [
       ],
       [
         "컬러 옵션",
-        "IVORY · KHAKI · BLACK"
+        "IVORY · BLUE GREY · BLACK"
       ]
     ]
   },
@@ -3166,6 +3177,26 @@ const PRODUCTS = [
   }
 ];
 
+const COLOR_HEX = {
+  "IVORY": "#F3EFE4",
+  "CREAM": "#EFE6D0",
+  "MINT": "#B9E0CD",
+  "SKY MINT": "#BDE3E0",
+  "SKYBLUE": "#B4D3EA",
+  "BLUE GREY": "#8A9DB3",
+  "KHAKI": "#B3A27D",
+  "LIGHT KHAKI": "#D0C3A5",
+  "KHAKI BROWN": "#97815F",
+  "TAN BROWN": "#B48A63",
+  "BROWN": "#7B5335",
+  "DARK BROWN": "#4B3323",
+  "MOCHA": "#71574A",
+  "CHARCOAL": "#3C3D40",
+  "DARK GREY": "#54585D",
+  "NAVY BLACK": "#1B2231",
+  "BLACK": "#151515"
+};
+
 (function resolveMedia(){
   var M = window.HACIE_MEDIA || {};
   PRODUCTS.forEach(function(p){
@@ -3488,8 +3519,15 @@ function renderSelected() {
   const cr = document.getElementById("colorRow");
   cr.replaceChildren();
   p.colors.forEach(c => {
-    const pill = el("button", "opt-pill" + (c === currentColor ? " active" : ""), c);
+    const pill = el("button", "opt-pill color-pill" + (c === currentColor ? " active" : ""));
     pill.type = "button";
+    const hex = COLOR_HEX[c];
+    if (hex) {
+      const sw = el("span", "opt-swatch");
+      sw.style.background = hex;
+      pill.appendChild(sw);
+    }
+    pill.appendChild(document.createTextNode(c));
     pill.addEventListener("click", () => {
       currentColor = c;
       galleryFilter = c;
